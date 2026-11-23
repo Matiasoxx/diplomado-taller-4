@@ -1,0 +1,41 @@
+﻿id,conjunto,texto,relevante
+V01,validacion,¿Qué información se muestra antes de confirmar una inversión a plazo?,D01
+V02,validacion,¿Puedo contratar un depósito por 60 días?,D02
+V03,validacion,¿Cuál es la inversión mínima por internet?,D03
+V04,validacion,¿La inversión se renueva sola si no marco ninguna opción?,D04
+V05,validacion,¿Puedo retirar solo una parte del dinero antes del vencimiento?,D05
+V06,validacion,¿Dónde recibiré el capital y los intereses cuando venza mi depósito?,D06
+V07,validacion,¿Qué debo revisar antes de confirmar un depósito en la banca en línea?,D07
+V08,validacion,¿Todos los clientes pueden acceder automáticamente a la campaña?,D08
+V09,validacion,¿Hasta qué fecha se mantienen vigentes las condiciones de la campaña?,D09
+V10,validacion,¿La tasa promocional se aplica a depósitos nuevos de 180 días?,D10
+V11,validacion,¿Por qué medios puedo hacer consultas sobre depósitos a plazo?,D11
+V12,validacion,¿Dónde puedo cambiar el correo al que llegan las campañas?,D12
+V13,validacion,¿Es normal que el banco pida un código de verificación por mensaje?,D13
+V14,validacion,¿De qué depende la aprobación de un crédito de consumo?,D14
+V15,validacion,¿Dónde puedo revisar los cargos asociados a mi tarjeta de crédito?,D15
+V16,validacion,¿Cuánto interés ganaré exactamente si invierto 500000 pesos?,
+V17,validacion,¿Qué sucursal abre los domingos?,
+V18,validacion,¿Cuántos puntos acumulo con mi tarjeta al comprar?,
+V19,validacion,¿Qué porcentaje de clientes aceptó la campaña?,
+V20,validacion,¿Cuál es el teléfono de atención del banco?,
+T01,prueba,¿Qué datos sobre la rentabilidad conozco antes de contratar un depósito?,D01
+T02,prueba,¿Se puede invertir a un plazo de 90 días?,D02
+T03,prueba,¿Puedo abrir un depósito digital por 80000 pesos?,D03
+T04,prueba,¿Cómo activo la renovación automática del depósito?,D04
+T05,prueba,¿Está garantizada la autorización para retirar anticipadamente mi inversión?,D05
+T06,prueba,¿Qué ocurre con los intereses de un depósito sin renovación al llegar a su fecha de término?,D06
+T07,prueba,¿Puedo abrir un depósito a plazo desde la plataforma digital del banco?,D07
+T08,prueba,¿Recibir una invitación promocional asegura que podré contratar?,D08
+T09,prueba,¿Una contratación realizada el 2 de diciembre de 2026 conserva la promoción de noviembre?,D09
+T10,prueba,¿Qué depósitos pueden recibir la tasa especial de la campaña?,D10
+T11,prueba,¿Un ejecutivo puede pedirme mi contraseña para atender una consulta?,D11
+T12,prueba,¿Cómo modifico mi número de teléfono para recibir comunicaciones?,D12
+T13,prueba,¿Qué debo hacer si recibo un correo que me solicita mi clave bancaria?,D13
+T14,prueba,¿Se garantiza la misma tasa de crédito de consumo a todos los solicitantes?,D14
+T15,prueba,¿Las tarjetas de crédito están siempre libres de cobros de mantención?,D15
+T16,prueba,¿Cuál es la tasa promocional exacta para mi depósito?,
+T17,prueba,¿Cuánto tarda la aprobación de un crédito de consumo?,
+T18,prueba,¿Existe un seguro gratuito asociado al depósito?,
+T19,prueba,¿Qué documentos debo llevar para abrir una cuenta corriente?,
+T20,prueba,¿Cuánto cuesta reponer una tarjeta extraviada?,

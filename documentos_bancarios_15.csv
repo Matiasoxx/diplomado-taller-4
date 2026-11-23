@@ -1,0 +1,16 @@
+﻿id,tema,texto
+D01,Depósitos a plazo,Los depósitos a plazo permiten invertir un monto por un período definido. La tasa y el rendimiento estimado se informan antes de confirmar la contratación.
+D02,Plazos disponibles,"Los depósitos a plazo pueden contratarse a 30, 60, 90 o 180 días. Las opciones disponibles se muestran al momento de la simulación."
+D03,Monto mínimo,El monto mínimo para contratar un depósito a plazo por canales digitales es de 100000 pesos chilenos. No se aceptan montos inferiores.
+D04,Renovación,"La renovación automática de un depósito a plazo debe seleccionarse durante la contratación. Si no se activa, el depósito vence en la fecha pactada."
+D05,Retiro anticipado,Los depósitos a plazo no permiten retiros parciales durante su vigencia. Las solicitudes de retiro anticipado están sujetas a evaluación y no se garantizan.
+D06,Pago al vencimiento,"Al vencimiento de un depósito no renovable, el capital y los intereses se abonan en la cuenta bancaria registrada por el cliente."
+D07,Contratación digital,"Los clientes con acceso habilitado pueden contratar depósitos a plazo desde la banca en línea. Deben revisar el monto, el plazo y la tasa antes de confirmar."
+D08,Campaña de captación,La campaña de depósitos a plazo está dirigida a clientes seleccionados mediante una invitación personalizada. Recibir una invitación no implica aprobación automática de la contratación.
+D09,Vigencia de la campaña,La campaña promocional de depósitos a plazo está vigente desde el 1 hasta el 30 de noviembre de 2026. Las condiciones promocionales no se aplican a contratos posteriores.
+D10,Condiciones promocionales,Los clientes invitados a la campaña pueden acceder a una tasa promocional únicamente para depósitos nuevos a 90 días. La tasa exacta se informa en la simulación individual.
+D11,Canales de contacto,Las consultas sobre depósitos a plazo se reciben mediante la banca en línea y las sucursales. Los ejecutivos no solicitan contraseñas ni códigos de autenticación.
+D12,Actualización de datos,"Para recibir comunicaciones de campañas, los clientes pueden actualizar su correo electrónico y teléfono desde la sección Perfil de la banca en línea."
+D13,Seguridad,"El banco nunca solicita claves, códigos de verificación ni contraseñas por correo electrónico o mensajería. Los mensajes sospechosos deben reportarse por los canales oficiales."
+D14,Créditos de consumo,Los créditos de consumo se evalúan según los antecedentes financieros y la capacidad de pago del solicitante. La aprobación y la tasa dependen de una evaluación individual.
+D15,Tarjetas y comisiones,Las tarjetas de crédito pueden tener comisiones de mantención según el plan contratado. El detalle de cargos se consulta en el contrato y en el estado de cuenta.
