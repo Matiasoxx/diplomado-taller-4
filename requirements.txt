@@ -2,3 +2,4 @@ sentence-transformers
 pandas
 scikit-learn
 openpyxl
+matplotlib
